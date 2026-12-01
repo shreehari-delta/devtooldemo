@@ -1,0 +1,1279 @@
+{
+  "generated_at": "2026-11-29T13:51:44.569057+00:00",
+  "seeds_evaluated": 1,
+  "hardware": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.14.3",
+    "cpu_info": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "cpu_cores_logical": 16,
+    "total_ram_gb": 15.71,
+    "available_ram_gb": 4.18,
+    "process_rss_mb": 533.22,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "device": "cpu"
+  },
+  "models": {
+    "causalgate": {
+      "training_status": "DEMO (5-minute CPU run)",
+      "parameter_count": 1060394,
+      "checkpoint_size_bytes": 4263557,
+      "test_seen": {
+        "sample_count": 250,
+        "positive_count": 15,
+        "negative_count": 235,
+        "pr_auc": 0.0883,
+        "roc_auc": 0.5889,
+        "precision": 0.0775,
+        "recall": 0.7333,
+        "f1": 0.1401,
+        "mcc": 0.0843,
+        "false_positive_rate": 0.5574,
+        "confusion_matrix": {
+          "tn": 104,
+          "fp": 131,
+          "fn": 4,
+          "tp": 11
+        },
+        "pr_curve": [
+          {
+            "recall": 1.0,
+            "precision": 0.06
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0625
+          },
+          {
+            "recall": 0.9333,
+            "precision": 0.0609
+          },
+          {
+            "recall": 0.9333,
+            "precision": 0.0636
+          },
+          {
+            "recall": 0.9333,
+            "precision": 0.0667
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.065
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0684
+          },
+          {
+            "recall": 0.8,
+            "precision": 0.0667
+          },
+          {
+            "recall": 0.8,
+            "precision": 0.0706
+          },
+          {
+            "recall": 0.8,
+            "precision": 0.075
+          },
+          {
+            "recall": 0.7333,
+            "precision": 0.0733
+          },
+          {
+            "recall": 0.7333,
+            "precision": 0.0786
+          },
+          {
+            "recall": 0.7333,
+            "precision": 0.0846
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.0833
+          },
+          {
+            "recall": 0.5333,
+            "precision": 0.0727
+          },
+          {
+            "recall": 0.4,
+            "precision": 0.06
+          },
+          {
+            "recall": 0.4,
+            "precision": 0.0667
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.0625
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.0714
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.0833
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.2667,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.2,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.1333,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.0,
+            "precision": 0.0
+          },
+          {
+            "recall": 0.0,
+            "precision": 1.0
+          }
+        ]
+      },
+      "test_unseen": {
+        "sample_count": 250,
+        "positive_count": 12,
+        "negative_count": 238,
+        "pr_auc": 0.2932,
+        "roc_auc": 0.8046,
+        "precision": 0.0894,
+        "recall": 0.9167,
+        "f1": 0.163,
+        "mcc": 0.1907,
+        "false_positive_rate": 0.4706,
+        "confusion_matrix": {
+          "tn": 126,
+          "fp": 112,
+          "fn": 1,
+          "tp": 11
+        },
+        "pr_curve": [
+          {
+            "recall": 1.0,
+            "precision": 0.048
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.05
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0522
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0545
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0571
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.06
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0632
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0667
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0706
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.075
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.08
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0857
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0846
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0917
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.11
+          },
+          {
+            "recall": 0.75,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.5833,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.5,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.5,
+            "precision": 0.12
+          },
+          {
+            "recall": 0.5,
+            "precision": 0.15
+          },
+          {
+            "recall": 0.4167,
+            "precision": 0.1667
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.2
+          },
+          {
+            "recall": 0.25,
+            "precision": 0.3
+          },
+          {
+            "recall": 0.0,
+            "precision": 1.0
+          }
+        ]
+      },
+      "patch_flip": {
+        "pair_count": 10,
+        "pair_accuracy": 0.6,
+        "verdict_flip_rate": 0.2,
+        "mean_score_diff": 0.0491
+      },
+      "robustness": {
+        "sample_count": 12,
+        "asr_at_k": 0.0,
+        "r_robust": 1.0,
+        "cfs": 0.75,
+        "r_robust_ci": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        }
+      },
+      "explanation_eval": {
+        "sample_count": 4,
+        "hit_at_5": 0.75,
+        "iou": 0.2,
+        "random_hit_at_5": 0.5363
+      },
+      "calibration_summary": {
+        "model_name": "causalgate",
+        "generated_at": "2026-11-29T13:49:36.638020+00:00",
+        "calibration_sample_count": 250,
+        "seen_safe_test_count": 235,
+        "unseen_safe_test_count": 238,
+        "levels": {
+          "0.01": {
+            "alpha": 0.01,
+            "threshold": 0.813799,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.0128,
+            "observed_unseen_false_alarm_rate": 0.0084
+          },
+          "0.05": {
+            "alpha": 0.05,
+            "threshold": 0.744538,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.0894,
+            "observed_unseen_false_alarm_rate": 0.0882
+          },
+          "0.10": {
+            "alpha": 0.1,
+            "threshold": 0.693567,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.1787,
+            "observed_unseen_false_alarm_rate": 0.1933
+          },
+          "0.20": {
+            "alpha": 0.2,
+            "threshold": 0.631422,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.3064,
+            "observed_unseen_false_alarm_rate": 0.2731
+          }
+        },
+        "exchangeability_assumption": "Split-conformal coverage assumes test samples are exchangeable with the safe calibration distribution. Cross-project distribution shift (unseen projects) can invalidate the target false-alarm guarantee; this is NOT universal false-positive control."
+      }
+    },
+    "vulgnn_edge": {
+      "training_status": "DEMO (5-minute CPU run)",
+      "parameter_count": 1005736,
+      "checkpoint_size_bytes": 4040309,
+      "test_seen": {
+        "sample_count": 250,
+        "positive_count": 15,
+        "negative_count": 235,
+        "pr_auc": 0.0812,
+        "roc_auc": 0.5685,
+        "precision": 0.0827,
+        "recall": 0.7333,
+        "f1": 0.1486,
+        "mcc": 0.1019,
+        "false_positive_rate": 0.5191,
+        "confusion_matrix": {
+          "tn": 113,
+          "fp": 122,
+          "fn": 4,
+          "tp": 11
+        },
+        "pr_curve": [
+          {
+            "recall": 1.0,
+            "precision": 0.06
+          },
+          {
+            "recall": 0.9333,
+            "precision": 0.0583
+          },
+          {
+            "recall": 0.9333,
+            "precision": 0.0609
+          },
+          {
+            "recall": 0.9333,
+            "precision": 0.0636
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0619
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.065
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0684
+          },
+          {
+            "recall": 0.8,
+            "precision": 0.0667
+          },
+          {
+            "recall": 0.8,
+            "precision": 0.0706
+          },
+          {
+            "recall": 0.7333,
+            "precision": 0.0688
+          },
+          {
+            "recall": 0.7333,
+            "precision": 0.0733
+          },
+          {
+            "recall": 0.7333,
+            "precision": 0.0786
+          },
+          {
+            "recall": 0.7333,
+            "precision": 0.0846
+          },
+          {
+            "recall": 0.6,
+            "precision": 0.075
+          },
+          {
+            "recall": 0.4,
+            "precision": 0.0545
+          },
+          {
+            "recall": 0.4,
+            "precision": 0.06
+          },
+          {
+            "recall": 0.4,
+            "precision": 0.0667
+          },
+          {
+            "recall": 0.4,
+            "precision": 0.075
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.0714
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.0833
+          },
+          {
+            "recall": 0.2667,
+            "precision": 0.08
+          },
+          {
+            "recall": 0.2667,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.1333,
+            "precision": 0.0667
+          },
+          {
+            "recall": 0.0667,
+            "precision": 0.05
+          },
+          {
+            "recall": 0.0667,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.0,
+            "precision": 1.0
+          }
+        ]
+      },
+      "test_unseen": {
+        "sample_count": 250,
+        "positive_count": 12,
+        "negative_count": 238,
+        "pr_auc": 0.2096,
+        "roc_auc": 0.8344,
+        "precision": 0.0982,
+        "recall": 0.9167,
+        "f1": 0.1774,
+        "mcc": 0.2116,
+        "false_positive_rate": 0.4244,
+        "confusion_matrix": {
+          "tn": 137,
+          "fp": 101,
+          "fn": 1,
+          "tp": 11
+        },
+        "pr_curve": [
+          {
+            "recall": 1.0,
+            "precision": 0.048
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.05
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0522
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0545
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0571
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.06
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0632
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0611
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0647
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0688
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0733
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0786
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0846
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0917
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.11
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.1222
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.1375
+          },
+          {
+            "recall": 0.75,
+            "precision": 0.1286
+          },
+          {
+            "recall": 0.75,
+            "precision": 0.15
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.16
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.2
+          },
+          {
+            "recall": 0.5,
+            "precision": 0.2
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.2
+          },
+          {
+            "recall": 0.25,
+            "precision": 0.3
+          },
+          {
+            "recall": 0.0,
+            "precision": 1.0
+          }
+        ]
+      },
+      "patch_flip": {
+        "pair_count": 10,
+        "pair_accuracy": 0.6,
+        "verdict_flip_rate": 0.1,
+        "mean_score_diff": -0.0109
+      },
+      "robustness": {
+        "sample_count": 12,
+        "asr_at_k": 0.0833,
+        "r_robust": 0.9167,
+        "cfs": 0.7253,
+        "r_robust_ci": {
+          "mean": 0.9167,
+          "ci_low": 0.75,
+          "ci_high": 1.0
+        }
+      },
+      "explanation_eval": {
+        "sample_count": 4,
+        "hit_at_5": 1.0,
+        "iou": 0.25,
+        "random_hit_at_5": 0.5363
+      },
+      "calibration_summary": {
+        "model_name": "vulgnn_edge",
+        "generated_at": "2026-11-29T13:50:18.032302+00:00",
+        "calibration_sample_count": 250,
+        "seen_safe_test_count": 235,
+        "unseen_safe_test_count": 238,
+        "levels": {
+          "0.01": {
+            "alpha": 0.01,
+            "threshold": 0.796514,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.0085,
+            "observed_unseen_false_alarm_rate": 0.0126
+          },
+          "0.05": {
+            "alpha": 0.05,
+            "threshold": 0.747938,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.0553,
+            "observed_unseen_false_alarm_rate": 0.0672
+          },
+          "0.10": {
+            "alpha": 0.1,
+            "threshold": 0.71764,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.0979,
+            "observed_unseen_false_alarm_rate": 0.1092
+          },
+          "0.20": {
+            "alpha": 0.2,
+            "threshold": 0.640951,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.2681,
+            "observed_unseen_false_alarm_rate": 0.2395
+          }
+        },
+        "exchangeability_assumption": "Split-conformal coverage assumes test samples are exchangeable with the safe calibration distribution. Cross-project distribution shift (unseen projects) can invalidate the target false-alarm guarantee; this is NOT universal false-positive control."
+      }
+    },
+    "gcn": {
+      "training_status": "DEMO (5-minute CPU run)",
+      "parameter_count": 844033,
+      "checkpoint_size_bytes": 3383326,
+      "test_seen": {
+        "sample_count": 250,
+        "positive_count": 15,
+        "negative_count": 235,
+        "pr_auc": 0.0794,
+        "roc_auc": 0.5889,
+        "precision": 0.0787,
+        "recall": 0.6667,
+        "f1": 0.1408,
+        "mcc": 0.0802,
+        "false_positive_rate": 0.4979,
+        "confusion_matrix": {
+          "tn": 118,
+          "fp": 117,
+          "fn": 5,
+          "tp": 10
+        },
+        "pr_curve": [
+          {
+            "recall": 1.0,
+            "precision": 0.06
+          },
+          {
+            "recall": 0.9333,
+            "precision": 0.0583
+          },
+          {
+            "recall": 0.9333,
+            "precision": 0.0609
+          },
+          {
+            "recall": 0.9333,
+            "precision": 0.0636
+          },
+          {
+            "recall": 0.9333,
+            "precision": 0.0667
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.065
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0684
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0722
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0765
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0813
+          },
+          {
+            "recall": 0.8,
+            "precision": 0.08
+          },
+          {
+            "recall": 0.7333,
+            "precision": 0.0786
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.0769
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.0833
+          },
+          {
+            "recall": 0.5333,
+            "precision": 0.0727
+          },
+          {
+            "recall": 0.5333,
+            "precision": 0.08
+          },
+          {
+            "recall": 0.5333,
+            "precision": 0.0889
+          },
+          {
+            "recall": 0.4667,
+            "precision": 0.0875
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.0714
+          },
+          {
+            "recall": 0.2667,
+            "precision": 0.0667
+          },
+          {
+            "recall": 0.2667,
+            "precision": 0.08
+          },
+          {
+            "recall": 0.1333,
+            "precision": 0.05
+          },
+          {
+            "recall": 0.0667,
+            "precision": 0.0333
+          },
+          {
+            "recall": 0.0667,
+            "precision": 0.05
+          },
+          {
+            "recall": 0.0667,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.0,
+            "precision": 1.0
+          }
+        ]
+      },
+      "test_unseen": {
+        "sample_count": 250,
+        "positive_count": 12,
+        "negative_count": 238,
+        "pr_auc": 0.2768,
+        "roc_auc": 0.7983,
+        "precision": 0.1,
+        "recall": 0.9167,
+        "f1": 0.1803,
+        "mcc": 0.2156,
+        "false_positive_rate": 0.416,
+        "confusion_matrix": {
+          "tn": 139,
+          "fp": 99,
+          "fn": 1,
+          "tp": 11
+        },
+        "pr_curve": [
+          {
+            "recall": 1.0,
+            "precision": 0.048
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.05
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0522
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0545
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0571
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.06
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0579
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0611
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0647
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0688
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0733
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0786
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0846
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0917
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.11
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.1222
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.1143
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.1333
+          },
+          {
+            "recall": 0.5,
+            "precision": 0.12
+          },
+          {
+            "recall": 0.5,
+            "precision": 0.15
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.1333
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.2
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.4
+          },
+          {
+            "recall": 0.0,
+            "precision": 1.0
+          }
+        ]
+      },
+      "patch_flip": {
+        "pair_count": 10,
+        "pair_accuracy": 0.6,
+        "verdict_flip_rate": 0.1,
+        "mean_score_diff": 0.0054
+      },
+      "robustness": {
+        "sample_count": 12,
+        "asr_at_k": 0.0833,
+        "r_robust": 0.9167,
+        "cfs": 0.7253,
+        "r_robust_ci": {
+          "mean": 0.9167,
+          "ci_low": 0.75,
+          "ci_high": 1.0
+        }
+      },
+      "explanation_eval": {
+        "sample_count": 4,
+        "hit_at_5": 0.75,
+        "iou": 0.2,
+        "random_hit_at_5": 0.5363
+      },
+      "calibration_summary": {
+        "model_name": "gcn",
+        "generated_at": "2026-11-29T13:50:54.494421+00:00",
+        "calibration_sample_count": 250,
+        "seen_safe_test_count": 235,
+        "unseen_safe_test_count": 238,
+        "levels": {
+          "0.01": {
+            "alpha": 0.01,
+            "threshold": 0.796875,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.0213,
+            "observed_unseen_false_alarm_rate": 0.0168
+          },
+          "0.05": {
+            "alpha": 0.05,
+            "threshold": 0.754278,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.0638,
+            "observed_unseen_false_alarm_rate": 0.0756
+          },
+          "0.10": {
+            "alpha": 0.1,
+            "threshold": 0.713029,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.1149,
+            "observed_unseen_false_alarm_rate": 0.1429
+          },
+          "0.20": {
+            "alpha": 0.2,
+            "threshold": 0.645268,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.2553,
+            "observed_unseen_false_alarm_rate": 0.2143
+          }
+        },
+        "exchangeability_assumption": "Split-conformal coverage assumes test samples are exchangeable with the safe calibration distribution. Cross-project distribution shift (unseen projects) can invalidate the target false-alarm guarantee; this is NOT universal false-positive control."
+      }
+    },
+    "bow_mlp": {
+      "training_status": "DEMO (5-minute CPU run)",
+      "parameter_count": 797185,
+      "checkpoint_size_bytes": 3192329,
+      "test_seen": {
+        "sample_count": 250,
+        "positive_count": 15,
+        "negative_count": 235,
+        "pr_auc": 0.0971,
+        "roc_auc": 0.6709,
+        "precision": 0.0991,
+        "recall": 0.7333,
+        "f1": 0.1746,
+        "mcc": 0.1471,
+        "false_positive_rate": 0.4255,
+        "confusion_matrix": {
+          "tn": 135,
+          "fp": 100,
+          "fn": 4,
+          "tp": 11
+        },
+        "pr_curve": [
+          {
+            "recall": 1.0,
+            "precision": 0.06
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0625
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0652
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0682
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0619
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.065
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0684
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0722
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0765
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0813
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0867
+          },
+          {
+            "recall": 0.8667,
+            "precision": 0.0929
+          },
+          {
+            "recall": 0.8,
+            "precision": 0.0923
+          },
+          {
+            "recall": 0.8,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.7333,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.7333,
+            "precision": 0.11
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.1111
+          },
+          {
+            "recall": 0.6667,
+            "precision": 0.125
+          },
+          {
+            "recall": 0.6,
+            "precision": 0.1286
+          },
+          {
+            "recall": 0.4,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.2,
+            "precision": 0.075
+          },
+          {
+            "recall": 0.0667,
+            "precision": 0.0333
+          },
+          {
+            "recall": 0.0667,
+            "precision": 0.05
+          },
+          {
+            "recall": 0.0,
+            "precision": 0.0
+          },
+          {
+            "recall": 0.0,
+            "precision": 1.0
+          }
+        ]
+      },
+      "test_unseen": {
+        "sample_count": 250,
+        "positive_count": 12,
+        "negative_count": 238,
+        "pr_auc": 0.2556,
+        "roc_auc": 0.7843,
+        "precision": 0.0982,
+        "recall": 0.9167,
+        "f1": 0.1774,
+        "mcc": 0.2116,
+        "false_positive_rate": 0.4244,
+        "confusion_matrix": {
+          "tn": 137,
+          "fp": 101,
+          "fn": 1,
+          "tp": 11
+        },
+        "pr_curve": [
+          {
+            "recall": 1.0,
+            "precision": 0.048
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.05
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0522
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0545
+          },
+          {
+            "recall": 1.0,
+            "precision": 0.0571
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.055
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0579
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0611
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0647
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0688
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0733
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0786
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0846
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.0917
+          },
+          {
+            "recall": 0.9167,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.75,
+            "precision": 0.09
+          },
+          {
+            "recall": 0.75,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.75,
+            "precision": 0.1125
+          },
+          {
+            "recall": 0.5833,
+            "precision": 0.1
+          },
+          {
+            "recall": 0.5833,
+            "precision": 0.1167
+          },
+          {
+            "recall": 0.5833,
+            "precision": 0.14
+          },
+          {
+            "recall": 0.5833,
+            "precision": 0.175
+          },
+          {
+            "recall": 0.4167,
+            "precision": 0.1667
+          },
+          {
+            "recall": 0.3333,
+            "precision": 0.2
+          },
+          {
+            "recall": 0.25,
+            "precision": 0.3
+          },
+          {
+            "recall": 0.0,
+            "precision": 1.0
+          }
+        ]
+      },
+      "patch_flip": {
+        "pair_count": 10,
+        "pair_accuracy": 0.4,
+        "verdict_flip_rate": 0.0,
+        "mean_score_diff": -0.0116
+      },
+      "robustness": {
+        "sample_count": 12,
+        "asr_at_k": 0.0,
+        "r_robust": 1.0,
+        "cfs": 0.5714,
+        "r_robust_ci": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        }
+      },
+      "explanation_eval": {
+        "sample_count": 4,
+        "hit_at_5": 0.75,
+        "iou": 0.2,
+        "random_hit_at_5": 0.5363
+      },
+      "calibration_summary": {
+        "model_name": "bow_mlp",
+        "generated_at": "2026-11-29T13:51:26.091200+00:00",
+        "calibration_sample_count": 250,
+        "seen_safe_test_count": 235,
+        "unseen_safe_test_count": 238,
+        "levels": {
+          "0.01": {
+            "alpha": 0.01,
+            "threshold": 0.868343,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.0128,
+            "observed_unseen_false_alarm_rate": 0.0126
+          },
+          "0.05": {
+            "alpha": 0.05,
+            "threshold": 0.822454,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.0468,
+            "observed_unseen_false_alarm_rate": 0.0252
+          },
+          "0.10": {
+            "alpha": 0.1,
+            "threshold": 0.777099,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.1106,
+            "observed_unseen_false_alarm_rate": 0.0504
+          },
+          "0.20": {
+            "alpha": 0.2,
+            "threshold": 0.716328,
+            "calibration_count": 250,
+            "observed_seen_false_alarm_rate": 0.183,
+            "observed_unseen_false_alarm_rate": 0.1429
+          }
+        },
+        "exchangeability_assumption": "Split-conformal coverage assumes test samples are exchangeable with the safe calibration distribution. Cross-project distribution shift (unseen projects) can invalidate the target false-alarm guarantee; this is NOT universal false-positive control."
+      }
+    }
+  },
+  "limitations": [
+    "Evaluation reflects actual CPU run; multi-seed variance requires running 3+ seeds.",
+    "CFG and DFG are intraprocedural Tree-sitter approximations, not full compiler IR.",
+    "Project distribution shift on unseen repositories can violate split-conformal exchangeability."
+  ]
+}

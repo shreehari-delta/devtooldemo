@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-11-30T12:39:28.907021+00:00",
+  "artifacts": {
+    "tokenizer": {
+      "path": "weights/tokenizer/tokenizer.json",
+      "sha256": "75677456fd613fc84414e88dc77e92c910828226bf76c3a3163db9dd91c691be",
+      "size_bytes": 4096508,
+      "kind": "tokenizer",
+      "model_name": null,
+      "training_status": null,
+      "recorded_at": "2026-11-29T13:26:56.919666+00:00",
+      "metadata": {
+        "source_name": "bpe_train_only_fallback",
+        "vocab_size": 49152,
+        "pad_id": 0,
+        "unk_id": 1,
+        "is_hf_transformers": false
+      }
+    },
+    "model_bow_mlp": {
+      "path": "weights/bow_mlp.pt",
+      "sha256": "99adb4261e7005aa4bd3cfe1a691fa3e0aad46dc581e13b9eaa7f700884c7929",
+      "size_bytes": 3192329,
+      "kind": "checkpoint",
+      "model_name": "bow_mlp",
+      "training_status": "DEMO (5-minute CPU run)",
+      "recorded_at": "2026-11-29T13:29:41.992868+00:00",
+      "metadata": {
+        "parameter_count": 797185,
+        "best_val_pr_auc": 0.5172,
+        "dataset_version": "diversevul_split_n=1600"
+      }
+    },
+    "model_gcn": {
+      "path": "weights/gcn.pt",
+      "sha256": "5cd4707f133e9ca2460e096885500ad7fe04478a6917e5303af8f52c6d3a9482",
+      "size_bytes": 3383326,
+      "kind": "checkpoint",
+      "model_name": "gcn",
+      "training_status": "DEMO (5-minute CPU run)",
+      "recorded_at": "2026-11-29T13:30:38.173178+00:00",
+      "metadata": {
+        "parameter_count": 844033,
+        "best_val_pr_auc": 0.5577,
+        "dataset_version": "diversevul_split_n=1600"
+      }
+    },
+    "model_vulgnn_edge": {
+      "path": "weights/vulgnn_edge.pt",
+      "sha256": "f0d3221c8f435348e935273bb043ca9e83a3ea6ca6606c82f7b15d3818b2c5ac",
+      "size_bytes": 4040309,
+      "kind": "checkpoint",
+      "model_name": "vulgnn_edge",
+      "training_status": "DEMO (5-minute CPU run)",
+      "recorded_at": "2026-11-29T13:33:28.740738+00:00",
+      "metadata": {
+        "parameter_count": 1005736,
+        "best_val_pr_auc": 0.5653,
+        "dataset_version": "diversevul_split_n=1600"
+      }
+    },
+    "model_causalgate": {
+      "path": "weights/causalgate.pt",
+      "sha256": "a605d25ba3718827ff5694ae7e69aac5a6c2faaf3c33d8ea0f9282b2c651dc4a",
+      "size_bytes": 4263557,
+      "kind": "checkpoint",
+      "model_name": "causalgate",
+      "training_status": "DEMO (5-minute CPU run)",
+      "recorded_at": "2026-11-29T13:48:34.238072+00:00",
+      "metadata": {
+        "parameter_count": 1060394,
+        "best_val_pr_auc": 0.5458,
+        "dataset_version": "diversevul_split_n=1600"
+      }
+    },
+    "onnx_causalgate": {
+      "path": "weights/causalgate.onnx",
+      "sha256": "9b60c2a22555cae9e3cbc3e61f85b3d575e55393910fc19c8f367c5eb0b58fbc",
+      "size_bytes": 4408798,
+      "kind": "onnx",
+      "model_name": "causalgate",
+      "training_status": null,
+      "recorded_at": "2026-11-30T12:39:27.539754+00:00",
+      "metadata": {
+        "opset_version": 17
+      }
+    },
+    "onnx_vulgnn_edge": {
+      "path": "weights/vulgnn_edge.onnx",
+      "sha256": "f5e2ba917e098e0ed038ffc3a7bc10a3c064cd2c6905ceefef3aea3cde62bcc6",
+      "size_bytes": 4184929,
+      "kind": "onnx",
+      "model_name": "vulgnn_edge",
+      "training_status": null,
+      "recorded_at": "2026-11-30T12:39:28.906982+00:00",
+      "metadata": {
+        "opset_version": 17
+      }
+    }
+  }
+}

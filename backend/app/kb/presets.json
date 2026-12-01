@@ -1,0 +1,78 @@
+{
+  "version": "1.0.0",
+  "disclaimer": "Expected labels are educational ground truth for demonstration, NOT guaranteed model outputs. Always run the model to obtain predictions.",
+  "presets": [
+    {
+      "id": "cwe-787-oob-write",
+      "title": "CWE-787: Out-of-bounds Write (strcpy)",
+      "cwe": "CWE-787",
+      "language": "c",
+      "expected_label": "VULNERABLE",
+      "provenance": "Curated NIST SARD Juliet-style minimal pattern",
+      "educational_explanation": "strcpy copies bytes from user_input into a fixed 32-byte stack buffer without checking length, allowing stack buffer overflow when strlen(user_input) >= 32.",
+      "source": "#include <string.h>\n\nvoid process_username(const char *user_input) {\n    char username_buf[32];\n    if (user_input == NULL) {\n        return;\n    }\n    strcpy(username_buf, user_input);\n}\n",
+      "fixed_source": "#include <string.h>\n#include <stdio.h>\n\nvoid process_username(const char *user_input) {\n    char username_buf[32];\n    if (user_input == NULL) {\n        return;\n    }\n    snprintf(username_buf, sizeof(username_buf), \"%s\", user_input);\n}\n",
+      "flaw_lines": [8]
+    },
+    {
+      "id": "cwe-416-uaf",
+      "title": "CWE-416: Use After Free",
+      "cwe": "CWE-416",
+      "language": "c",
+      "expected_label": "VULNERABLE",
+      "provenance": "Curated CWE-416 heap lifecycle testcase",
+      "educational_explanation": "session_buf is freed on error flag check, then dereferenced in printf when audit_mode is enabled along the same control path.",
+      "source": "#include <stdlib.h>\n#include <stdio.h>\n\nint handle_session(int close_early, int audit_mode) {\n    char *session_buf = (char *)malloc(64);\n    if (!session_buf) {\n        return -1;\n    }\n    session_buf[0] = 'A';\n    if (close_early) {\n        free(session_buf);\n    }\n    if (audit_mode) {\n        printf(\"%c\\n\", session_buf[0]);\n    }\n    if (!close_early) {\n        free(session_buf);\n    }\n    return 0;\n}\n",
+      "fixed_source": "#include <stdlib.h>\n#include <stdio.h>\n\nint handle_session(int close_early, int audit_mode) {\n    char *session_buf = (char *)malloc(64);\n    if (!session_buf) {\n        return -1;\n    }\n    session_buf[0] = 'A';\n    if (audit_mode) {\n        printf(\"%c\\n\", session_buf[0]);\n    }\n    if (close_early) {\n        free(session_buf);\n        session_buf = NULL;\n        return 0;\n    }\n    free(session_buf);\n    session_buf = NULL;\n    return 0;\n}\n",
+      "flaw_lines": [14]
+    },
+    {
+      "id": "cwe-190-int-overflow",
+      "title": "CWE-190: Integer Overflow in Allocation",
+      "cwe": "CWE-190",
+      "language": "c",
+      "expected_label": "VULNERABLE",
+      "provenance": "Curated CWE-190 allocation wraparound testcase",
+      "educational_explanation": "count * elem_size can wrap around 32-bit unsigned arithmetic, causing malloc to allocate a tiny buffer followed by a large loop write.",
+      "source": "#include <stdlib.h>\n#include <stdint.h>\n\nuint32_t *alloc_records(uint32_t count, uint32_t seed) {\n    uint32_t total_bytes = count * sizeof(uint32_t);\n    uint32_t *arr = (uint32_t *)malloc(total_bytes);\n    if (arr == NULL) {\n        return NULL;\n    }\n    for (uint32_t i = 0; i < count; i++) {\n        arr[i] = seed + i;\n    }\n    return arr;\n}\n",
+      "fixed_source": "#include <stdlib.h>\n#include <stdint.h>\n\nuint32_t *alloc_records(uint32_t count, uint32_t seed) {\n    if (count == 0 || count > SIZE_MAX / sizeof(uint32_t)) {\n        return NULL;\n    }\n    uint32_t *arr = (uint32_t *)calloc((size_t)count, sizeof(uint32_t));\n    if (arr == NULL) {\n        return NULL;\n    }\n    for (uint32_t i = 0; i < count; i++) {\n        arr[i] = seed + i;\n    }\n    return arr;\n}\n",
+      "flaw_lines": [5, 6]
+    },
+    {
+      "id": "cwe-476-null-deref",
+      "title": "CWE-476: NULL Pointer Dereference",
+      "cwe": "CWE-476",
+      "language": "c",
+      "expected_label": "VULNERABLE",
+      "provenance": "Curated CWE-476 unchecked allocation dereference",
+      "educational_explanation": "malloc may return NULL under memory pressure; writing buf[0] without checking buf == NULL triggers a NULL pointer dereference.",
+      "source": "#include <stdlib.h>\n\nchar *create_tag(char prefix) {\n    char *buf = (char *)malloc(16);\n    buf[0] = prefix;\n    buf[1] = '\\0';\n    return buf;\n}\n",
+      "fixed_source": "#include <stdlib.h>\n\nchar *create_tag(char prefix) {\n    char *buf = (char *)malloc(16);\n    if (buf == NULL) {\n        return NULL;\n    }\n    buf[0] = prefix;\n    buf[1] = '\\0';\n    return buf;\n}\n",
+      "flaw_lines": [5]
+    },
+    {
+      "id": "safe-bounded-copy",
+      "title": "Safe Function: Bounds-Checked Buffer Copy",
+      "cwe": "NONE",
+      "language": "c",
+      "expected_label": "SAFE",
+      "provenance": "Curated safe reference C implementation",
+      "educational_explanation": "Explicitly validates non-NULL pointers, enforces length < dst_size, uses bounded memcpy, and guarantees NUL termination.",
+      "source": "#include <string.h>\n#include <stddef.h>\n\nint safe_copy(char *dst, size_t dst_size, const char *src) {\n    if (dst == NULL || src == NULL || dst_size == 0) {\n        return -1;\n    }\n    size_t len = strlen(src);\n    if (len >= dst_size) {\n        return -1;\n    }\n    memcpy(dst, src, len);\n    dst[len] = '\\0';\n    return 0;\n}\n",
+      "fixed_source": null,
+      "flaw_lines": []
+    },
+    {
+      "id": "known-failure-spurious-api",
+      "title": "Known Failure Case: Safe Guarded strcpy (Spurious API Bias)",
+      "cwe": "NONE (Known Failure Mode)",
+      "language": "c",
+      "expected_label": "SAFE",
+      "provenance": "CausalGate adversarial honesty benchmark",
+      "educational_explanation": "Demonstrates a known failure mode: strcpy is guarded by an exact strlen(src) < sizeof(buf) check, making it safe, yet detectors over-indexed on the strcpy API token often raise a false alarm.",
+      "source": "#include <string.h>\n\nint copy_if_fits(const char *src) {\n    char buf[64];\n    if (src == NULL) {\n        return -1;\n    }\n    if (strlen(src) >= sizeof(buf)) {\n        return -1;\n    }\n    strcpy(buf, src);\n    return 0;\n}\n",
+      "fixed_source": null,
+      "flaw_lines": []
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "description": "CWE metadata and explanatory hints for CausalGate. CWE hints are suggestive triage aids, not formal verification.",
+  "cwes": {
+    "CWE-787": {
+      "name": "Out-of-bounds Write",
+      "description": "The software writes data past the end or before the beginning of the intended buffer.",
+      "common_apis": ["strcpy", "strcat", "sprintf", "memcpy", "memmove"],
+      "remediation": "Use bounded copies (snprintf, strlcpy/memcpy_s) and validate destination capacity."
+    },
+    "CWE-120": {
+      "name": "Buffer Copy without Checking Size of Input",
+      "description": "Classic buffer overflow when input is copied into a fixed buffer without size validation.",
+      "common_apis": ["gets", "scanf", "strcpy"],
+      "remediation": "Enforce explicit input length bounds matching buffer capacity."
+    },
+    "CWE-125": {
+      "name": "Out-of-bounds Read",
+      "description": "The software reads data past the end or before the beginning of the intended buffer.",
+      "common_apis": ["memcpy", "array_indexing"],
+      "remediation": "Validate read index and length against actual buffer bounds."
+    },
+    "CWE-416": {
+      "name": "Use After Free",
+      "description": "Referencing memory after it has been freed can corrupt memory or lead to code execution.",
+      "common_apis": ["free", "delete"],
+      "remediation": "Set pointers to NULL after free and ensure no alias accesses freed memory."
+    },
+    "CWE-415": {
+      "name": "Double Free",
+      "description": "Calling free() more than once on the same memory allocation without an intervening reallocation corrupts heap metadata.",
+      "common_apis": ["free", "delete"],
+      "remediation": "Set pointers to NULL immediately after free() and ensure each allocation has a single owner."
+    },
+    "CWE-190": {
+      "name": "Integer Overflow or Wraparound",
+      "description": "An arithmetic operation wraps around, producing a small value used for buffer allocation or indexing.",
+      "common_apis": ["malloc", "calloc", "realloc"],
+      "remediation": "Check for overflow before arithmetic or use size-checked allocation helpers like calloc."
+    },
+    "CWE-476": {
+      "name": "NULL Pointer Dereference",
+      "description": "Dereferencing a pointer expected to be valid when it is NULL causes a crash or undefined behavior.",
+      "common_apis": ["malloc", "calloc", "realloc", "fopen"],
+      "remediation": "Check pointer for NULL before dereferencing."
+    },
+    "CWE-134": {
+      "name": "Use of Externally-Controlled Format String",
+      "description": "Using an untrusted variable as a format string enables memory disclosure or arbitrary writes.",
+      "common_apis": ["printf", "fprintf", "snprintf", "syslog"],
+      "remediation": "Always pass a string literal as the format specifier, e.g., printf(\"%s\", msg)."
+    }
+  }
+}

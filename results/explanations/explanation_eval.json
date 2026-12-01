@@ -1,0 +1,26 @@
+{
+  "causalgate": {
+    "sample_count": 4,
+    "hit_at_5": 0.75,
+    "iou": 0.2,
+    "random_hit_at_5": 0.5363
+  },
+  "vulgnn_edge": {
+    "sample_count": 4,
+    "hit_at_5": 1.0,
+    "iou": 0.25,
+    "random_hit_at_5": 0.5363
+  },
+  "gcn": {
+    "sample_count": 4,
+    "hit_at_5": 0.75,
+    "iou": 0.2,
+    "random_hit_at_5": 0.5363
+  },
+  "bow_mlp": {
+    "sample_count": 4,
+    "hit_at_5": 0.75,
+    "iou": 0.2,
+    "random_hit_at_5": 0.5363
+  }
+}

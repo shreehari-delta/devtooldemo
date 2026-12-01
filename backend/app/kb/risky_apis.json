@@ -1,0 +1,94 @@
+{
+  "version": "1.1.0",
+  "description": "Non-LLM static knowledge base rules combined with AST/CFG pointer-lifetime analysis. Matches are heuristic signals, NOT proof of vulnerability.",
+  "rules": [
+    {
+      "rule_id": "KB-001",
+      "pattern": "strcpy",
+      "regex": "\\bstrcpy\\s*\\(",
+      "category": "unbounded_string_copy",
+      "cwe_hint": "CWE-787",
+      "severity": "HIGH",
+      "risk_weight": 0.9,
+      "explanation": "strcpy copies until NUL without knowing destination buffer capacity, risking out-of-bounds write.",
+      "limitations": "Safe if caller proves source string length fits destination buffer."
+    },
+    {
+      "rule_id": "KB-002",
+      "pattern": "strcat",
+      "regex": "\\bstrcat\\s*\\(",
+      "category": "unbounded_string_concat",
+      "cwe_hint": "CWE-787",
+      "severity": "HIGH",
+      "risk_weight": 0.85,
+      "explanation": "strcat appends without destination bounds check, risking buffer overflow.",
+      "limitations": "Safe if remaining buffer capacity was strictly verified before call."
+    },
+    {
+      "rule_id": "KB-003",
+      "pattern": "sprintf",
+      "regex": "\\b(sprintf|vsprintf)\\s*\\(",
+      "category": "unbounded_format_write",
+      "cwe_hint": "CWE-787",
+      "severity": "HIGH",
+      "risk_weight": 0.85,
+      "explanation": "sprintf/vsprintf writes formatted output without a destination size bound; prefer snprintf.",
+      "limitations": "Safe when format string and arguments have statically bounded maximum output length smaller than buffer."
+    },
+    {
+      "rule_id": "KB-004",
+      "pattern": "gets",
+      "regex": "\\bgets\\s*\\(",
+      "category": "unbounded_input",
+      "cwe_hint": "CWE-120",
+      "severity": "CRITICAL",
+      "risk_weight": 1.0,
+      "explanation": "gets reads unbounded input from stdin until newline/EOF and was removed in C11.",
+      "limitations": "Cannot be used safely on untrusted input."
+    },
+    {
+      "rule_id": "KB-005",
+      "pattern": "memcpy_memmove",
+      "regex": "\\b(memcpy|memmove|strncpy|bcopy)\\s*\\(",
+      "category": "buffer_copy_length",
+      "cwe_hint": "CWE-787",
+      "severity": "MEDIUM",
+      "risk_weight": 0.55,
+      "explanation": "Raw memory/bounded string copy can overflow if length exceeds destination allocation or lacks NUL termination.",
+      "limitations": "Safe when size is derived from destination size and verified against source size."
+    },
+    {
+      "rule_id": "KB-006",
+      "pattern": "unsafe_scanf",
+      "regex": "\\b(scanf|sscanf|fscanf)\\s*\\([^;]*%s",
+      "category": "unbounded_scanf_string",
+      "cwe_hint": "CWE-120",
+      "severity": "HIGH",
+      "risk_weight": 0.8,
+      "explanation": "Unbounded %s specifier in scanf family writes characters without buffer length limit.",
+      "limitations": "Width-bounded specifiers (e.g., %31s) mitigate overflow."
+    },
+    {
+      "rule_id": "KB-007",
+      "pattern": "alloc_size_arithmetic",
+      "regex": "\\b(malloc|calloc|realloc|alloca)\\s*\\([^;]*[\\*\\+\\-]",
+      "category": "integer_allocation_arithmetic",
+      "cwe_hint": "CWE-190",
+      "severity": "HIGH",
+      "risk_weight": 0.8,
+      "explanation": "Arithmetic inside allocation size calculation can wrap/overflow (especially 32-bit or signed types), leading to undersized allocation.",
+      "limitations": "Safe if operands are validated against overflow bounds before multiplication/addition."
+    },
+    {
+      "rule_id": "KB-010",
+      "pattern": "format_string_non_literal",
+      "regex": "\\b(printf|fprintf|snprintf|syslog)\\s*\\(\\s*([^\"\\)]+\\s*,\\s*)?[A-Za-z_][A-Za-z0-9_]*\\s*\\)",
+      "category": "format_string",
+      "cwe_hint": "CWE-134",
+      "severity": "HIGH",
+      "risk_weight": 0.85,
+      "explanation": "Passing a non-literal variable directly as format string risks format-string injection (%n, %x).",
+      "limitations": "Safe if the variable points strictly to a constant literal format string."
+    }
+  ]
+}

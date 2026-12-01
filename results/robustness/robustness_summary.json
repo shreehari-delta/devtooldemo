@@ -1,0 +1,46 @@
+{
+  "causalgate": {
+    "sample_count": 12,
+    "asr_at_k": 0.0,
+    "r_robust": 1.0,
+    "cfs": 0.75,
+    "r_robust_ci": {
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0
+    }
+  },
+  "vulgnn_edge": {
+    "sample_count": 12,
+    "asr_at_k": 0.0833,
+    "r_robust": 0.9167,
+    "cfs": 0.7253,
+    "r_robust_ci": {
+      "mean": 0.9167,
+      "ci_low": 0.75,
+      "ci_high": 1.0
+    }
+  },
+  "gcn": {
+    "sample_count": 12,
+    "asr_at_k": 0.0833,
+    "r_robust": 0.9167,
+    "cfs": 0.7253,
+    "r_robust_ci": {
+      "mean": 0.9167,
+      "ci_low": 0.75,
+      "ci_high": 1.0
+    }
+  },
+  "bow_mlp": {
+    "sample_count": 12,
+    "asr_at_k": 0.0,
+    "r_robust": 1.0,
+    "cfs": 0.5714,
+    "r_robust_ci": {
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0
+    }
+  }
+}

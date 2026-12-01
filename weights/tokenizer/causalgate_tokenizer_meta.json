@@ -1,0 +1,7 @@
+{
+  "source_name": "bpe_train_only_fallback",
+  "vocab_size": 49152,
+  "pad_id": 0,
+  "unk_id": 1,
+  "is_hf_transformers": false
+}

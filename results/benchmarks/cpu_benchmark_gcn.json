@@ -1,0 +1,55 @@
+{
+  "model_name": "gcn",
+  "training_status": "DEMO (5-minute CPU run)",
+  "parameter_count": 844033,
+  "checkpoint_size_bytes": 3383326,
+  "measured_at": "2026-11-29T13:54:17.005730+00:00",
+  "hardware": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.14.3",
+    "cpu_info": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "cpu_cores_logical": 16,
+    "total_ram_gb": 15.71,
+    "available_ram_gb": 4.03,
+    "process_rss_mb": 713.77,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "device": "cpu"
+  },
+  "benchmarks": {
+    "threads_1": {
+      "num_threads": 1,
+      "num_functions": 200,
+      "warmup_runs": 20,
+      "parse_graph_p50_ms": 5.38,
+      "parse_graph_p95_ms": 27.637,
+      "tokenize_encode_p50_ms": 21.855,
+      "tokenize_encode_p95_ms": 76.376,
+      "model_only_p50_ms": 4.382,
+      "model_only_p95_ms": 10.367,
+      "end_to_end_p50_ms": 32.523,
+      "end_to_end_p95_ms": 111.988,
+      "throughput_fn_per_sec": 23.26
+    },
+    "threads_4": {
+      "num_threads": 4,
+      "num_functions": 200,
+      "warmup_runs": 20,
+      "parse_graph_p50_ms": 5.38,
+      "parse_graph_p95_ms": 27.637,
+      "tokenize_encode_p50_ms": 21.855,
+      "tokenize_encode_p95_ms": 76.376,
+      "model_only_p50_ms": 2.92,
+      "model_only_p95_ms": 5.079,
+      "end_to_end_p50_ms": 29.905,
+      "end_to_end_p95_ms": 105.045,
+      "throughput_fn_per_sec": 24.3
+    }
+  },
+  "dynamic_int8_linear": {
+    "available": true,
+    "threads": 1,
+    "model_only_p50_ms": 6.319,
+    "model_only_p95_ms": 11.182
+  }
+}

@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: causalgate-staged-audit
+        name: CausalGate C/C++ Security Gate (advisory)
+        entry: python -m backend.app.cli audit --staged
+        language: system
+        pass_filenames: false
+        types_or: [c, c++]

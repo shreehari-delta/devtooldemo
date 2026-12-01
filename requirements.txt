@@ -1,0 +1,26 @@
+# CausalGate Backend Dependencies (CPU-first, open-source)
+fastapi==0.162.2
+uvicorn==0.54.0
+pydantic==2.14.3
+pydantic-settings==2.16.3
+python-multipart==0.0.33
+torch==2.15.0
+torch-geometric==2.8.1
+numpy==2.5.4
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+networkx==3.7
+tree-sitter==0.27.0
+tree-sitter-c==0.24.2
+tree-sitter-cpp==0.23.4
+datasets==5.2.0
+tokenizers==0.23.2
+transformers==5.17.0
+psutil==7.2.2
+httpx==0.28.1
+pytest==9.2.0
+onnx==1.23.2
+onnxruntime==1.32.0
+mcp==2.3.0
+cryptography>=43.0.0

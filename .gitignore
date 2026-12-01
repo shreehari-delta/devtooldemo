@@ -1,0 +1,36 @@
+# Python & Node artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# Keys, credentials, and local SQLite databases
+*.key
+data/checkpoints/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Large raw/cached datasets, intermediate checkpoints, and runtime sandboxes
+data/raw/*.jsonl
+data/raw/*.json
+data/processed/*.jsonl
+data/processed/*.json
+data/splits/*.jsonl
+data/splits/split_manifest.json
+data/build_studio/
+data/engineer_imports/
+data/engineer_samples/
+data/engineer_sandboxes/
+data/exec_sandboxes/
+data/graphs/
+results/evaluation/_ablation_ckpts/

@@ -1,0 +1,38 @@
+{
+  "model_name": "bow_mlp",
+  "generated_at": "2026-11-29T13:51:26.091200+00:00",
+  "calibration_sample_count": 250,
+  "seen_safe_test_count": 235,
+  "unseen_safe_test_count": 238,
+  "levels": {
+    "0.01": {
+      "alpha": 0.01,
+      "threshold": 0.868343,
+      "calibration_count": 250,
+      "observed_seen_false_alarm_rate": 0.0128,
+      "observed_unseen_false_alarm_rate": 0.0126
+    },
+    "0.05": {
+      "alpha": 0.05,
+      "threshold": 0.822454,
+      "calibration_count": 250,
+      "observed_seen_false_alarm_rate": 0.0468,
+      "observed_unseen_false_alarm_rate": 0.0252
+    },
+    "0.10": {
+      "alpha": 0.1,
+      "threshold": 0.777099,
+      "calibration_count": 250,
+      "observed_seen_false_alarm_rate": 0.1106,
+      "observed_unseen_false_alarm_rate": 0.0504
+    },
+    "0.20": {
+      "alpha": 0.2,
+      "threshold": 0.716328,
+      "calibration_count": 250,
+      "observed_seen_false_alarm_rate": 0.183,
+      "observed_unseen_false_alarm_rate": 0.1429
+    }
+  },
+  "exchangeability_assumption": "Split-conformal coverage assumes test samples are exchangeable with the safe calibration distribution. Cross-project distribution shift (unseen projects) can invalidate the target false-alarm guarantee; this is NOT universal false-positive control."
+}

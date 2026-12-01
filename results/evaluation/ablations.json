@@ -1,0 +1,34 @@
+{
+  "ablations": {
+    "full_causalgate": {
+      "best_val_pr_auc": 0.6204,
+      "best_epoch": 3,
+      "parameter_count": 1060394
+    },
+    "no_causal_attention": {
+      "best_val_pr_auc": 0.6337,
+      "best_epoch": 3,
+      "parameter_count": 1060394
+    },
+    "no_kb_features": {
+      "best_val_pr_auc": 0.6282,
+      "best_epoch": 3,
+      "parameter_count": 1060394
+    },
+    "no_consistency_loss": {
+      "best_val_pr_auc": 0.6141,
+      "best_epoch": 3,
+      "parameter_count": 1060394
+    },
+    "no_pair_loss": {
+      "best_val_pr_auc": 0.6151,
+      "best_epoch": 3,
+      "parameter_count": 1060394
+    },
+    "no_intervention_loss": {
+      "best_val_pr_auc": 0.6199,
+      "best_epoch": 3,
+      "parameter_count": 1060394
+    }
+  }
+}
